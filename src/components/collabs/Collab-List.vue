@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import CollabChip from './Collab-Chip.vue';
 import { useStore, type Collab } from '../../store';
-import { ref } from 'vue';
+import { ref, watch } from 'vue';
 
 const store = useStore();
 
@@ -14,6 +14,8 @@ const addQuery2 = ref('');
 
 const searchInput = ref('');
 const showedCollabs = ref<Collab[]>([...store.collabs]);
+
+watch(() => store.version, onSearch, { deep: true });
 
 function addCollab(addState: boolean) {
     if (weapon1Ref.value === DEFAULT_ADD_WEAPON)

@@ -44,5 +44,9 @@ export const useStore = defineStore('collab', () => {
     return ((collab.weapon1 === weapon1 && collab.weapon2 === weapon2) || (collab.weapon1 === weapon2 && collab.weapon2 === weapon1))
   }
 
-  return { weapons, collabs, fuzzyMatch, collabEquals, display }
+  const version = ref(0);
+  
+  function triggerReload() { version.value++; }
+
+  return { weapons, collabs, fuzzyMatch, collabEquals, display, version, triggerReload };
 })

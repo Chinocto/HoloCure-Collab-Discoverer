@@ -1,13 +1,15 @@
 <script setup lang="ts">
 import WeaponChip from './Weapon-Chip.vue';
 import { useStore } from '../../store';
-import { ref } from 'vue';
+import { ref, watch } from 'vue';
 
 const store = useStore();
 
 const inputSearchField = ref('');
 const inputAddField = ref('');
 const showed = ref<string[]>([...store.weapons]);
+
+watch(() => store.version, onSearch, { deep: true });
 
 function addNewWeapon() {
     const name = inputAddField.value.trim();

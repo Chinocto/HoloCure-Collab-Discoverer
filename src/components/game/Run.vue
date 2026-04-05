@@ -21,6 +21,7 @@ const pickerList = ref<string[]>([...store.weapons]);
 const everyCollab = ref<Collab[]>([]);
 
 watch(slots, remakeCollabs, { deep: true });
+watch(() => store.version, reset, { deep: true });
 
 function onPickerInput() {
     const input = pickerSearchInput.value;
