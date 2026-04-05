@@ -432,4 +432,29 @@ body {
   flex-direction: column;
   align-items: flex-start;
   gap: 0.5rem;
+  margin: 5px;
+}
+
+.settings-panel {
+  position: fixed;
+  left: -280px;
+  top: 0;
+  width: 250px;
+  height: 100vh;
+  background: #2d0f4e;
+  border-right: 2px solid #7c3aed;
+  padding: 1rem;
+  transition: left 0.25s ease;
+  z-index: 100;
+}
+
+.settings-panel.open {
+  left: 0;
+}
+
+.settings-toggle {
+  position: fixed;
+  left: 1rem;
+  top: 1rem;
+  z-index: 101;
 }
