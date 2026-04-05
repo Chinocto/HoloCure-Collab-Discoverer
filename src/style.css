@@ -267,10 +267,6 @@ body {
   min-height: 0;
 }
 
-.weapon-list-section {
-  max-height: 350px;
-}
-
 .weapon-list-section,
 .collab-list-section {
   display: flex;
