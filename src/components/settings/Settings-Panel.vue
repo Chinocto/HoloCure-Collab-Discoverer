@@ -16,3 +16,29 @@ const settingsOpen = ref(false);
         </div>
     </Teleport>
 </template>
+
+<style scoped>
+.settings-toggle {
+  position: fixed;
+  left: 1rem;
+  top: 1rem;
+  z-index: 101;
+}
+
+.settings-panel {
+  position: fixed;
+  left: -280px;
+  top: 0;
+  width: 250px;
+  height: 100vh;
+  background: var(--hc-bg);
+  border-right: 2px solid var(--hc-primary);
+  padding: 1rem;
+  transition: left 0.25s ease;
+  z-index: 100;
+}
+
+.settings-panel.open {
+  left: 0;
+}
+</style>

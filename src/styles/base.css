@@ -1,0 +1,41 @@
+:root {
+  --font-pixel: 'Press Start 2P', monospace;
+  --hc-bg: #2d0f4e;
+  --hc-border: #4c1d95;
+  --hc-surface: #2d0f4e;
+  --hc-text: #f0d6ff;
+  --hc-text-muted: #e9d5ff;
+  --hc-primary: #7c3aed;
+  --hc-primary-strong: #c084fc;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  background: #1a0a2e;
+  font-family: var(--font-pixel);
+}
+
+#app {
+  padding: 1.5rem;
+  color: var(--hc-text);
+  height: 100%;
+  overflow: hidden;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: var(--font-pixel);
+}

@@ -1,0 +1,79 @@
+.hc-input {
+  background: var(--hc-bg);
+  border: 2px solid var(--hc-primary);
+  border-radius: 4px;
+  color: var(--hc-text);
+  font-family: var(--font-pixel);
+  font-size: 9px;
+  padding: 8px 10px;
+  outline: none;
+}
+
+.add-row .hc-input {
+  flex: 1;
+}
+
+.hc-input:focus {
+  border-color: var(--hc-primary-strong);
+}
+
+.hc-input::placeholder {
+  color: #6b21a8;
+}
+
+.hc-btn {
+  background: #4c1d95;
+  border: 2px solid var(--hc-primary);
+  border-radius: 4px;
+  color: #e9d5ff;
+  font-family: var(--font-pixel);
+  font-size: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.hc-btn:hover {
+  background: #6d28d9;
+  border-color: var(--hc-primary-strong);
+}
+
+.hc-btn.confirm {
+  background: #14532d;
+  border-color: #16a34a;
+  color: #bbf7d0;
+}
+
+.hc-btn.confirm:hover {
+  background: #15803d;
+}
+
+.hc-btn.deny {
+  background: #450a0a;
+  border-color: #dc2626;
+  color: #fecaca;
+}
+
+.hc-btn.deny:hover {
+  background: #7f1d1d;
+}
+
+.hc-btn.remove {
+  background: #1e1b4b;
+  border-color: #4338ca;
+  color: #c7d2fe;
+  font-size: 7px;
+  padding: 5px 8px;
+}
+
+.collab-entry .hc-btn.confirm:not(.active) {
+  background: transparent;
+  border-color: #14532d;
+  color: #14532d;
+}
+
+.collab-entry .hc-btn.deny:not(.active) {
+  background: transparent;
+  border-color: #450a0a;
+  color: #7f1d1d;
+}

@@ -1,0 +1,15 @@
+.section-title {
+  font-size: 9px;
+  color: var(--hc-primary-strong);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  margin-top: 1rem;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--hc-border);
+}
+
+.search-input {
+  width: 100%;
+  margin-bottom: 12px;
+}

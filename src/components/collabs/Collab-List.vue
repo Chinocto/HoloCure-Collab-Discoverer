@@ -117,3 +117,81 @@ function onSearch() {
         </div>
     </Transition>
 </template>
+
+<style scoped>
+.collab-list-section {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+
+.collab-add-row {
+  background: #1a0535;
+  border: 1px solid var(--hc-border);
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 1rem;
+}
+
+.picker-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.collab-picker {
+  flex: 1;
+  background: var(--hc-bg);
+  border: 1px solid var(--hc-primary);
+  border-radius: 4px;
+  padding: 8px;
+}
+
+.collab-picker label {
+  font-size: 7px;
+  color: var(--hc-primary);
+  display: block;
+  margin-bottom: 4px;
+}
+
+.collab-picker input {
+  background: transparent;
+  border: none;
+  color: var(--hc-text);
+  font-family: var(--font-pixel);
+  font-size: 8px;
+  width: 100%;
+  outline: none;
+}
+
+.collab-picker .selected {
+  font-size: 8px;
+  color: var(--hc-primary-strong);
+  margin-top: 4px;
+}
+
+.plus {
+  font-size: 14px;
+  color: var(--hc-primary);
+  font-family: monospace;
+}
+
+.status-row {
+  display: flex;
+  gap: 6px;
+}
+
+.collab-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 1rem;
+  padding: 0;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+}
+</style>

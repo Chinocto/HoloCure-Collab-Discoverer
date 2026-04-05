@@ -61,3 +61,13 @@ function destroyData() {
         <button class="hc-btn deny" @click="destroyData">Erase All Data</button>
     </div>
 </template>
+
+<style scoped>
+.btn-col {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin: 5px;
+}
+</style>

@@ -111,8 +111,8 @@ function reset() {
     </ul>
 
     <Teleport to="body">
-        <div class="run-picker" :class="{ open: pickerOpen }">
-            <div class="modal" v-if="pickerOpen && slots.includes(null)">
+        <div class="run-picker" :class="{ open: pickerOpen && slots.includes(null) }">
+            <div class="modal">
                 <button class="hc-btn" @click="pickerOpen = false">X</button>
                 <input class="hc-input search-input" v-model="pickerSearchInput" @input="onPickerInput" type="text">
                 <ul>
@@ -141,3 +141,108 @@ function reset() {
         <RunCollabList :name="'Non-Collabs'" :collab-list="everyCollab.filter(c => c.state === false)" />
     </div>
 </template>
+
+<style scoped>
+.run-slots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.run-slot {
+  width: 180px;
+  list-style: none;
+}
+
+.run-slot-empty button {
+  width: 100%;
+  background: var(--hc-surface);
+  border: 2px dashed var(--hc-border);
+  border-radius: 4px;
+  color: #6b21a8;
+  font-family: var(--font-pixel);
+  font-size: 8px;
+  padding: 12px;
+  cursor: pointer;
+}
+
+.run-slot-empty button:hover {
+  border-color: var(--hc-primary);
+  color: var(--hc-primary-strong);
+}
+
+.run-picker {
+  position: fixed;
+  right: -320px;
+  top: 0;
+  width: 300px;
+  height: 100vh;
+  background: var(--hc-bg);
+  border-left: 2px solid var(--hc-primary);
+  padding: 1rem;
+  transition: right 0.25s ease;
+  overflow-y: auto;
+  z-index: 100;
+  overflow-x: hidden;
+}
+
+.run-picker.open {
+  right: 0;
+}
+
+.run-picker ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 1rem;
+}
+
+.run-picker li {
+  width: 100%;
+}
+
+.run-picker li button {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: 1px solid var(--hc-border);
+  border-radius: 4px;
+  color: var(--hc-text);
+  font-family: var(--font-pixel);
+  font-size: 8px;
+  padding: 8px 10px;
+  cursor: pointer;
+}
+
+.run-picker li button:hover {
+  background: var(--hc-border);
+}
+
+.run-picker input {
+  width: 100%;
+}
+
+.run-picker > button {
+  float: right;
+  margin-bottom: 1rem;
+}
+
+.modal {
+  background: var(--hc-bg);
+  border: 2px solid var(--hc-primary);
+  border-radius: 6px;
+  padding: 1.5rem;
+  min-width: 300px;
+  max-height: 60vh;
+  overflow-y: auto;
+}
+
+.run-collabs {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+</style>
