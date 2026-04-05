@@ -20,4 +20,4 @@ But hey, <big>it works!</big>
 
 ### Thanks for reading that.
 
-[Display Text](https://holocure-collab-discoverer.vercel.app/)
+[The tool's accessable online with this!](https://holocure-collab-discoverer.vercel.app/)
