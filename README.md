@@ -19,3 +19,5 @@ Aaand he also explained me how to make a Vue project, it's my first one, so sorr
 But hey, <big>it works!</big>
 
 ### Thanks for reading that.
+
+[Display Text](https://holocure-collab-discoverer.vercel.app/)
