@@ -82,6 +82,8 @@ function confirmCollab(collab: Collab, state: boolean) {
     store.collabs.push({ weapon1: collab.weapon1, weapon2: collab.weapon2, state: state });
     if (state)
         makeCollab(collab);
+    else
+        remakeCollabs();
 }
 
 function makeCollab(collab: Collab) {
@@ -111,7 +113,7 @@ function reset() {
         <div class="run-picker" :class="{ open: pickerOpen }">
             <div class="modal" v-if="pickerOpen && slots.includes(null)">
                 <button class="hc-btn" @click="pickerOpen = false">X</button>
-                <input v-model="pickerSearchInput" @input="onPickerInput" type="text">
+                <input class="hc-input search-input" v-model="pickerSearchInput" @input="onPickerInput" type="text">
                 <ul>
                     <li v-for="weaponName in pickerList.filter(name => {
                         for (const slt of slots) {
